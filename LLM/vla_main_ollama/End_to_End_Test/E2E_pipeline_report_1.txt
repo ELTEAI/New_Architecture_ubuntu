@@ -1,0 +1,176 @@
+=========================================================
+🤖 机器狗 VLA 终极架构端到端 (E2E) 测试报告
+测试时间: 2026-03-26 01:22:32
+数据源: 原始图像文件 (模拟实机摄像头流)
+MODEL_WEIGHTS 加载耗时: 0.010 s (10.5 ms)
+MODEL_WEIGHTS 路径: D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\trained_model\best_mp_gesture_model.pth
+=========================================================
+
+--- 样本 1: episode_055 | 真实意图: 招手 (ID: 0) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 4.37 s (4372.1 ms)
+🔍 小脑输出: Action_ID = 6 ❌ [置信度: 85.0%]
+🧠 大脑决策: ❌ (耗时 5470.4ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 6,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+--- 样本 2: episode_126 | 真实意图: 完全静止 (ID: 1) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 3.98 s (3983.0 ms)
+🔍 小脑输出: Action_ID = 1 ✅ [置信度: 94.1%]
+🧠 大脑决策: ✅ (耗时 5265.3ms)
+{
+    "Target_Mode": 0,
+    "Action_ID": 1,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": false
+}
+
+
+--- 样本 3: episode_127 | 真实意图: 完全静止 (ID: 1) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 4.01 s (4008.3 ms)
+🔍 小脑输出: Action_ID = 1 ✅ [置信度: 98.1%]
+🧠 大脑决策: ✅ (耗时 4793.5ms)
+{
+    "Target_Mode": 0,
+    "Action_ID": 1,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": false
+}
+
+
+--- 样本 4: episode_140 | 真实意图: 完全静止 (ID: 1) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 3.92 s (3924.6 ms)
+🔍 小脑输出: Action_ID = 1 ✅ [置信度: 87.5%]
+🧠 大脑决策: ✅ (耗时 5010.7ms)
+{
+    "Target_Mode": 0,
+    "Action_ID": 1,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": false
+}
+
+
+--- 样本 5: episode_557 | 真实意图: 打滚 (ID: 10) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 4.13 s (4125.1 ms)
+🔍 小脑输出: Action_ID = 10 ✅ [置信度: 91.8%]
+🧠 大脑决策: ✅ (耗时 4895.0ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 10,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+--- 样本 6: episode_569 | 真实意图: 打滚 (ID: 10) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 4.03 s (4029.6 ms)
+🔍 小脑输出: Action_ID = 10 ✅ [置信度: 96.4%]
+🧠 大脑决策: ✅ (耗时 4790.2ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 10,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+--- 样本 7: episode_571 | 真实意图: 打滚 (ID: 10) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 3.96 s (3964.8 ms)
+🔍 小脑输出: Action_ID = 10 ✅ [置信度: 97.5%]
+🧠 大脑决策: ✅ (耗时 4799.0ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 10,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+--- 样本 8: episode_579 | 真实意图: 打滚 (ID: 10) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 4.33 s (4334.8 ms)
+🔍 小脑输出: Action_ID = 10 ✅ [置信度: 98.6%]
+🧠 大脑决策: ✅ (耗时 4483.5ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 10,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+--- 样本 9: episode_614 | 真实意图: 摆姿势 (ID: 11) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 4.05 s (4051.4 ms)
+🔍 小脑输出: Action_ID = 11 ✅ [置信度: 94.2%]
+🧠 大脑决策: ✅ (耗时 4852.5ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 11,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+--- 样本 10: episode_662 | 真实意图: 拜年/作揖 (ID: 12) ---
+👁️ MediaPipe 处理 150 帧图像耗时: 4.08 s (4083.6 ms)
+🔍 小脑输出: Action_ID = 12 ✅ [置信度: 98.7%]
+🧠 大脑决策: ✅ (耗时 4471.2ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 12,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+=========================================================
+🏆 终极 E2E 测试圆满结束！最终成绩单：
+---------------------------------------------------------
+⚖️ MODEL_WEIGHTS 加载耗时 : 0.010 s (10.5 ms)
+👁️ MediaPipe 累计帧数 1500 | 总耗时 40.88 s | 平均每样本 4.09 s | 平均每帧 27.3 ms
+👁️+🧠 图像提取+小脑准确率 :  90.00% (9/10)
+🤖     大脑全链路准确率   :  90.00% (9/10)
+=========================================================

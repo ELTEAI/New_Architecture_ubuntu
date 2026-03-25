@@ -32,29 +32,34 @@
 **/*.gguf
 **/*.ggml
 
+# 例外：以下目录为训练/测试产物，仍纳入版本库（抵消上方的 *.pt/*.pth 等规则）
+!**/trained_model/
+!**/trained_model/**
+!**/checkpoints/
+!**/checkpoints/**
+!**/checkpoint/
+!**/checkpoint/**
+!**/weights/
+!**/weights/**
+!**/outputs/
+!**/outputs/**
+!**/wandb/
+!**/wandb/**
+!**/mlruns/
+!**/mlruns/**
+!**/lightning_logs/
+!**/lightning_logs/**
+!**/runs/
+!**/runs/**
+!**/train_log/
+!**/train_log/**
+
 # Hugging Face / 缓存
 **/.cache/huggingface/
 **/hub/
 
 # Ollama 本地模型缓存（本仓库内若拷了整棵目录）
 LLM/Ollama/model/
-
-# 训练产物目录
-**/trained_model/
-**/checkpoints/
-**/checkpoint/
-**/weights/
-**/outputs/
-**/wandb/
-**/mlruns/
-**/lightning_logs/
-**/runs/
-
-# ========== 训练与测试日志/大报告 ==========
-**/train_log/
-**/*.log
-**/output/Test_Report/
-**/*_report_*.txt
 
 # ========== Python / 环境 ==========
 __pycache__/

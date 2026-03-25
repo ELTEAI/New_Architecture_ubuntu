@@ -1,0 +1,79 @@
+=========================================================
+🤖 机器狗 VLA 架构全链路 (感知 -> 监督) 测试报告
+测试时间: 2026-03-26 00:39:20
+=========================================================
+
+--- 样本 1: episode_102.npy ---
+🔍 感知层输出: Action_ID = 1 (完全静止) [置信度: 96.9%]
+🧠 大模型决策: (耗时 4641.3ms)
+{
+    "Target_Mode": 0,
+    "Action_ID": 1,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": false
+}
+
+
+--- 样本 2: episode_133.npy ---
+🔍 感知层输出: Action_ID = 1 (完全静止) [置信度: 92.2%]
+🧠 大模型决策: (耗时 5235.3ms)
+{
+    "Target_Mode": 0,
+    "Action_ID": 1,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": false
+}
+
+
+--- 样本 3: episode_633.npy ---
+🔍 感知层输出: Action_ID = 11 (摆姿势) [置信度: 97.5%]
+🧠 大模型决策: (耗时 5590.9ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 11,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
+
+--- 样本 4: episode_249.npy ---
+🔍 感知层输出: Action_ID = 3 (左横移) [置信度: 99.7%]
+🧠 大模型决策: (耗时 5608.8ms)
+{
+    "Target_Mode": 1,
+    "Action_ID": 3,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.3,
+        "omega": 0.0
+    },
+    "Status_Block": false
+}
+
+
+--- 样本 5: episode_484.npy ---
+🔍 感知层输出: Action_ID = 8 (起立) [置信度: 99.5%]
+🧠 大模型决策: (耗时 5515.6ms)
+{
+    "Target_Mode": 2,
+    "Action_ID": 8,
+    "Speed": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "omega": 0.0
+    },
+    "Status_Block": true
+}
+
