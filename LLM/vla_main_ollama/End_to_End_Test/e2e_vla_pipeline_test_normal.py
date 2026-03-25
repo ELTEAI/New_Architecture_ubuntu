@@ -48,12 +48,12 @@ class RobotGestureClassifier(nn.Module):
 # ==========================================
 # 2. 路径、配置与真值标签
 # ==========================================
-DATA_BASE_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\data"
-MODEL_WEIGHTS = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\trained_model\best_mp_gesture_model.pth"
-TASK_PATH = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic\holistic_landmarker.task"
+DATA_BASE_DIR = r"/home/ubuntu/New_Architecture/data"
+MODEL_WEIGHTS = r"/home/ubuntu/New_Architecture/1D_CNN_GRU_mediapipe/trained_model/best_mp_gesture_model.pth"
+TASK_PATH = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic/holistic_landmarker.task"
 
 # 🎯 全新的输出路径：End-to-End Test
-OUTPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\LLM\vla_main_ollama\End_to_End_Test"
+OUTPUT_DIR = r"/home/ubuntu/New_Architecture/LLM/vla_main_ollama/End_to_End_Test"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 ACTION_MAP = {

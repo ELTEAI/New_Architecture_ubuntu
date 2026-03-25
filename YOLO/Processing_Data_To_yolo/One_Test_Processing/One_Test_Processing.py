@@ -14,8 +14,8 @@ print("⏳ 正在加载 YOLO 姿态模型...")
 model = YOLO("yolo11n-pose.pt") 
 
 # 2. 配置你的专属路径 (使用 r 前缀防止 Windows 路径中的 \ 被转义)
-INPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\data\episode_520\images"
-OUTPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\YOLO\Processing_Data_To_yolo\One_Test_Processing"
+INPUT_DIR = r"/home/ubuntu/New_Architecture/data/episode_520/images"
+OUTPUT_DIR = r"/home/ubuntu/New_Architecture/YOLO/Processing_Data_To_yolo/One_Test_Processing"
 
 # 确保输出目录存在，如果不存在则自动创建
 os.makedirs(OUTPUT_DIR, exist_ok=True)

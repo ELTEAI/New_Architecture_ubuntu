@@ -48,10 +48,10 @@ class RobotGestureClassifier(nn.Module):
 # ==========================================
 # 2. 路径与配置
 # ==========================================
-DATA_BASE_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\data"
-MODEL_WEIGHTS = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\trained_model\best_mp_gesture_model.pth"
-TASK_PATH = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic\holistic_landmarker.task"
-OUTPUT_BASE = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\sample_test\output"
+DATA_BASE_DIR = r"/home/ubuntu/New_Architecture/data"
+MODEL_WEIGHTS = r"/home/ubuntu/New_Architecture/1D_CNN_GRU_mediapipe/trained_model/best_mp_gesture_model.pth"
+TASK_PATH = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic/holistic_landmarker.task"
+OUTPUT_BASE = r"/home/ubuntu/New_Architecture/1D_CNN_GRU_mediapipe/sample_test/output"
 REPORT_DIR = os.path.join(OUTPUT_BASE, "Test_Report")
 CHART_DIR = os.path.join(OUTPUT_BASE, "chart", "Normal")
 

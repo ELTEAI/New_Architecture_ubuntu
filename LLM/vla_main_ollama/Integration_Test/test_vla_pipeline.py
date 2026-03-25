@@ -44,9 +44,9 @@ class RobotGestureClassifier(nn.Module):
 # ==========================================
 # 2. 路径、配置与真值标签
 # ==========================================
-MODEL_WEIGHTS = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\trained_model\best_mp_gesture_model.pth"
-TENSOR_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic\Processed_Tensors"
-OUTPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\LLM\vla_main_ollama\Integration_Test"
+MODEL_WEIGHTS = r"/home/ubuntu/New_Architecture/1D_CNN_GRU_mediapipe/trained_model/best_mp_gesture_model.pth"
+TENSOR_DIR = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic/Processed_Tensors"
+OUTPUT_DIR = r"/home/ubuntu/New_Architecture/LLM/vla_main_ollama/Integration_Test"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

@@ -21,8 +21,8 @@ print(f"📌 推理设备: {torch.cuda.get_device_name(0) if USE_CUDA else 'CPU'
 
 # 2. 路径配置 (请核对原始图像数据存放的根目录)
 # 假设你的 700 个文件夹都在这个 data 目录下
-BASE_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\data" 
-OUTPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\YOLO\Processed_Tensors"
+BASE_DIR = r"/home/ubuntu/New_Architecture/data" 
+OUTPUT_DIR = r"/home/ubuntu/New_Architecture/YOLO/Processed_Tensors"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

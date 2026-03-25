@@ -10,7 +10,7 @@ import urllib.request
 # ==========================================
 # 0. 准备 MediaPipe 模型
 # ==========================================
-MODEL_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic"
+MODEL_DIR = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic"
 os.makedirs(MODEL_DIR, exist_ok=True)
 MODEL_PATH = os.path.join(MODEL_DIR, "holistic_landmarker.task")
 
@@ -22,8 +22,8 @@ if not os.path.exists(MODEL_PATH):
 # ==========================================
 # 1. 路径配置
 # ==========================================
-BASE_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\data" 
-OUTPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic\Processed_Tensors"
+BASE_DIR = r"/home/ubuntu/New_Architecture/data" 
+OUTPUT_DIR = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic/Processed_Tensors"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

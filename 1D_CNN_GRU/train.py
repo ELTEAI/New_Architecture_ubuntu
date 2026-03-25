@@ -13,7 +13,7 @@ from sklearn.metrics import precision_score, recall_score, f1_score
 # ==========================================
 # 0. 全局日志系统配置 (Logging Setup)
 # ==========================================
-LOG_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU\train_log"
+LOG_DIR = r"/home/ubuntu/New_Architecture/1D_CNN_GRU/train_log"
 os.makedirs(LOG_DIR, exist_ok=True)
 
 # 生成带有时间戳的日志文件名，例如: train_20260325_153000.log
@@ -114,8 +114,8 @@ def train_model():
     logger.info("==================================================")
 
     # 路径配置
-    NPY_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\YOLO\Processed_Tensors"
-    MODEL_SAVE_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU\trained_model"
+    NPY_DIR = r"/home/ubuntu/New_Architecture/YOLO/Processed_Tensors"
+    MODEL_SAVE_DIR = r"/home/ubuntu/New_Architecture/1D_CNN_GRU/trained_model"
     os.makedirs(MODEL_SAVE_DIR, exist_ok=True) 
     MODEL_SAVE_PATH = os.path.join(MODEL_SAVE_DIR, "best_gesture_model.pth")
     

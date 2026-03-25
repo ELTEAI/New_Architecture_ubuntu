@@ -53,7 +53,7 @@ def read_npy_file(file_path):
 # 主程序入口
 if __name__ == "__main__":
     # 使用原始字符串写法的路径（避免转义问题）
-    npy_file_path = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\YOLO\Processed_Tensors\episode_001.npy"
+    npy_file_path = r"/home/ubuntu/New_Architecture/YOLO/Processed_Tensors/episode_001.npy"
     
     # 调用函数读取文件
     npy_data = read_npy_file(npy_file_path)

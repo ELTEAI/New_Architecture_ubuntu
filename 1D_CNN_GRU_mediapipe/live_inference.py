@@ -75,7 +75,7 @@ def run_live_inference():
     print(f"🔥 当前推理设备: {device}")
 
     # --- A. 加载模型 ---
-    MODEL_WEIGHTS = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\trained_model\best_mp_gesture_model.pth"
+    MODEL_WEIGHTS = r"/home/ubuntu/New_Architecture/1D_CNN_GRU_mediapipe/trained_model/best_mp_gesture_model.pth"
     
     if not os.path.exists(MODEL_WEIGHTS):
         print(f"❌ 找不到权重文件: {MODEL_WEIGHTS}")
@@ -87,7 +87,7 @@ def run_live_inference():
     print("🧠 意图识别大脑已上线！")
 
     # --- B. 准备 MediaPipe 引擎 ---
-    MODEL_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic"
+    MODEL_DIR = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic"
     MP_TASK_PATH = os.path.join(MODEL_DIR, "holistic_landmarker.task")
     
     if not os.path.exists(MP_TASK_PATH):

@@ -19,7 +19,7 @@ def run_live_inference():
     yolo_model = YOLO("yolo26n-pose.pt") 
     
     # 加载你刚刚炼好的 GRU 大脑权重
-    MODEL_WEIGHTS = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU\trained_model\best_gesture_model.pth"
+    MODEL_WEIGHTS = r"/home/ubuntu/New_Architecture/1D_CNN_GRU/trained_model/best_gesture_model.pth"
     action_model = RobotGestureClassifier(num_classes=13).to(device)
     action_model.load_state_dict(torch.load(MODEL_WEIGHTS, map_location=device))
     action_model.eval() # 极其重要：切换到推理模式，关闭 Dropout

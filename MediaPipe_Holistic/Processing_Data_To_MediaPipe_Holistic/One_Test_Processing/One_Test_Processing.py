@@ -9,7 +9,7 @@ import urllib.request
 # ==========================================
 # 0. 自动下载最新的 Holistic Tasks 模型文件
 # ==========================================
-MODEL_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic"
+MODEL_DIR = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic"
 os.makedirs(MODEL_DIR, exist_ok=True)
 MODEL_PATH = os.path.join(MODEL_DIR, "holistic_landmarker.task")
 
@@ -22,8 +22,8 @@ if not os.path.exists(MODEL_PATH):
 # ==========================================
 # 1. 路径配置
 # ==========================================
-INPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\data\episode_001\images"
-OUTPUT_NPY_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic\Processing_Data_To_MediaPipe_Holistic\One_Test_Processing"
+INPUT_DIR = r"/home/ubuntu/New_Architecture/data/episode_001/images"
+OUTPUT_NPY_DIR = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic/Processing_Data_To_MediaPipe_Holistic/One_Test_Processing"
 OUTPUT_PIC_DIR = os.path.join(OUTPUT_NPY_DIR, "picture")
 
 os.makedirs(OUTPUT_NPY_DIR, exist_ok=True)

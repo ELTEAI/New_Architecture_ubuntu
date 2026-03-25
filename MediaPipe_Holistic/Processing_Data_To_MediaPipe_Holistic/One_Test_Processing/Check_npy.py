@@ -2,7 +2,7 @@ import numpy as np
 import os
 
 # 配置你要检查的 npy 文件路径 (默认指向我们刚才测试生成的文件)
-FILE_PATH = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic\Processing_Data_To_MediaPipe_Holistic\One_Test_Processing\episode_001.npy"
+FILE_PATH = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic/Processing_Data_To_MediaPipe_Holistic/One_Test_Processing/episode_001.npy"
 
 def inspect_npy_file(file_path):
     if not os.path.exists(file_path):

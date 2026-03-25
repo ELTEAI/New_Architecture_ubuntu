@@ -1,7 +1,7 @@
 import numpy as np
 
 # 加载刚刚生成的文件
-data = np.load(r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\YOLO\Processing_Data_To_yolo\One_Test_Processing\episode_001.npy")
+data = np.load(r"/home/ubuntu/New_Architecture/YOLO/Processing_Data_To_yolo/One_Test_Processing/episode_001.npy")
 
 # 打印一下形状确认
 print("数据形状:", data.shape) 

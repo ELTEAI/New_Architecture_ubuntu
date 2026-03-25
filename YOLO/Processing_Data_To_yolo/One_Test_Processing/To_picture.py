@@ -11,8 +11,8 @@ def visualize_keypoints():
     model = YOLO("yolo11n-pose.pt") 
     
     # 1. 路径配置
-    INPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\data\episode_520\images"
-    OUTPUT_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\YOLO\Processing_Data_To_yolo\One_Test_Processing\picture"
+    INPUT_DIR = r"/home/ubuntu/New_Architecture/data/episode_520/images"
+    OUTPUT_DIR = r"/home/ubuntu/New_Architecture/YOLO/Processing_Data_To_yolo/One_Test_Processing/picture"
     
     # 确保输出目录存在
     os.makedirs(OUTPUT_DIR, exist_ok=True)

@@ -13,7 +13,7 @@ from sklearn.metrics import precision_score, recall_score, f1_score
 # ==========================================
 # 0. 全局日志系统配置 (指向新的 MediaPipe 目录)
 # ==========================================
-LOG_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\train_log"
+LOG_DIR = r"/home/ubuntu/New_Architecture/1D_CNN_GRU_mediapipe/train_log"
 os.makedirs(LOG_DIR, exist_ok=True)
 
 log_filename = datetime.now().strftime("train_mp_%Y%m%d_%H%M%S.log")
@@ -115,8 +115,8 @@ def train_model():
     logger.info("==================================================")
 
     # 路径配置
-    NPY_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\MediaPipe_Holistic\Processed_Tensors"
-    MODEL_SAVE_DIR = r"D:\unitree_go2_vla_adapter_dataset\New_Architecture\1D_CNN_GRU_mediapipe\trained_model"
+    NPY_DIR = r"/home/ubuntu/New_Architecture/MediaPipe_Holistic/Processed_Tensors"
+    MODEL_SAVE_DIR = r"/home/ubuntu/New_Architecture/1D_CNN_GRU_mediapipe/trained_model"
     os.makedirs(MODEL_SAVE_DIR, exist_ok=True) 
     MODEL_SAVE_PATH = os.path.join(MODEL_SAVE_DIR, "best_mp_gesture_model.pth")
     
