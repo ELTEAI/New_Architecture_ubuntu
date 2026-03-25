@@ -5,3 +5,6 @@ LLM/models/blobs/
 
 # 解压后的 episode 数据集
 data/
+
+# 本地 SSH 私钥目录（勿提交）
+SSH_key/
